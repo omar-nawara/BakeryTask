@@ -1,0 +1,260 @@
+body {
+  margin: 0px;
+}
+.clear-fix {
+  clear: both;
+}
+
+.home {
+  background-image: url(./ptoto/drew-coffman-1872.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+
+.home .navbar {
+  height: 100px;
+  padding: 20px 60px 20px 100px;
+}
+
+.home .navbar .logo {
+  width: 50%;
+  float: left;
+}
+
+.home .logo img {
+  width: 200px;
+}
+
+.home .navbar .list {
+  width: 50%;
+  float: right;
+}
+
+.home .navbar ul li {
+  font-size: 18px;
+  margin: 0px 20px;
+  display: inline-block;
+}
+
+.home .navbar ul li a {
+  color: white;
+  text-decoration: none;
+}
+.home .homecontent {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+  margin-top: 130px;
+}
+
+.home .homecontent p {
+  color: white;
+  font-size: 25px;
+}
+
+.home .homecontent h1 {
+  color: white;
+  font-size: 75px;
+  margin: 0;
+}
+
+.home .homecontent .btn1 {
+  background-color: rgb(105, 82, 30);
+  padding: 15px 25px;
+  border: none;
+  color: white;
+}
+
+.home .homecontent .btn2 {
+  background-color: transparent;
+  border: 2px solid white;
+  padding: 15px 20px;
+  color: white;
+}
+
+/* end home */
+
+/* start about */
+
+.about {
+  padding: 80px 0px;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.about .aboutimage {
+  width: 45%;
+  display: inline-block;
+}
+
+.about .aboutimage img {
+  width: 100%;
+}
+
+.about .aboutcontent {
+  width: 45%;
+  display: inline-block;
+  vertical-align: top;
+  padding: 50px 40px;
+}
+
+.aboutcontent h2 {
+  font-size: 32px;
+}
+
+.aboutcontent p {
+  font-size: 16px;
+  color: #888;
+  line-height: 28px;
+}
+
+.aboutcontent .icon img {
+  float: left;
+}
+
+.aboutcontent .icon p {
+  float: left;
+}
+
+/* end about */
+
+/* start our location */
+
+.our {
+  padding: 80px 0px;
+  background-color: rgb(250, 250, 250);
+}
+
+.our .ourcontent {
+  width: 45%;
+  display: inline-block;
+  vertical-align: top;
+  padding: 40px 0px;
+  line-height: 25px;
+}
+
+.our .ourcontent p {
+  color: #888;
+}
+
+.our .ourimage {
+  width: 45%;
+  display: inline-block;
+}
+
+.our .ourimage img {
+  width: 100%;
+}
+
+/* end our location */
+
+/* start baking */
+.baking {
+  padding: 50px 0px;
+  text-align: center;
+}
+
+.baking p {
+  color: #888;
+}
+
+.baking .card {
+  width: 30%;
+  float: left;
+  margin: 0px 20px;
+  padding: 20px 0px;
+}
+
+.baking .card img {
+  width: 100%;
+}
+
+.baking .card p {
+  line-height: 20px;
+  color: #888;
+}
+
+/* end baking */
+
+/* start contact */
+
+.contact .contactcontent {
+  width: 45%;
+  vertical-align: top;
+  float: left;
+}
+
+.contactimage {
+  width: 45%;
+  float: left;
+}
+.contacticon img {
+  float: left;
+}
+.contactcontent {
+  background-color: rgb(74, 74, 75);
+}
+.contacticon p {
+  padding: 20px 0px 0px 0px;
+}
+.contactcontent p {
+  line-height: 20px;
+  color: #888;
+}
+
+/* end contact */
+
+/* start footer */
+
+.footer {
+  background-color: #403d38;
+  padding: 50px 0px;
+}
+
+.footer .card {
+  width: 23%;
+  float: left;
+}
+
+.footer .card img {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.footer .card p {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.footer .card h4 {
+  color: white;
+}
+
+.footer .spec {
+  background-image: url(./ptoto/contact-details-map.png);
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* end footer */
+
+/* start end */
+
+.end {
+  background-color: #353330;
+}
+
+.end .container {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+  padding: 50px 0px;
+}
+
+.end p {
+  color: #777777;
+}
